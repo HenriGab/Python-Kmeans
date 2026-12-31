@@ -1,34 +1,26 @@
-# Python coursework | Computer Engineering
+# Python labs · Computer Engineering
 
-A collection of university labs, worked examples and exercises exported from Google Colab. The material includes class notes, starter code and my experiments. Some exercise prompts are open; these are not all finished applications.
+University coursework in Python, from working with arrays to training neural networks. This collection includes class examples, exercises and my experiments.
 
-## Explore the work
+## Interactive notebooks
 
-| Topic | Files | What to look for |
+Select a title to **view the code and plots on GitHub**, or open it in **Google Colab** and choose *Runtime → Run all*. The notebooks are in Portuguese. Each runs independently.
+
+| Notebook | What it shows | Run |
 | --- | --- | --- |
-| Foundations | [Collections](python/fundamentals/01_collections.py) · [NumPy](python/fundamentals/02_numpy.py) | Arrays, sets, dictionaries, matrix operations and plots |
-| Clustering | [K-means](python/machine_learning/03_kmeans.py) | Compare generated labels and predicted clusters across ten datasets. The last figure highlights mismatches. |
-| Classification | [Support vector machines](python/machine_learning/05_svm.py) | Linear and RBF decision boundaries, followed by exploratory wine data analysis |
-| Neural networks | [Playground notes](python/deep_learning/07_playground.md) · [Moons](python/deep_learning/08_moons.py) · [Circles](python/deep_learning/09_circles.py) | Decision boundaries, training parameters and classification metrics |
-| Handwritten digits | [MNIST I](python/deep_learning/10_mnist_part1.py) · [MNIST II](python/deep_learning/11_mnist_part2.py) | Feedforward networks with TensorFlow and Keras |
-| Computer vision | [OCR](python/computer_vision/ocr.py) | Read text from a local image with Tesseract |
+| [09 · Circles](python/deep_learning/09_circles.ipynb) | How a small network separates two noisy rings | [Open in Colab](https://colab.research.google.com/github/HenriGab/Python-Kmeans/blob/main/python/deep_learning/09_circles.ipynb) |
+| [10 · MNIST I](python/deep_learning/10_mnist_part1.ipynb) | How 784 pixels become a handwritten digit prediction | [Open in Colab](https://colab.research.google.com/github/HenriGab/Python-Kmeans/blob/main/python/deep_learning/10_mnist_part1.ipynb) |
+| [11 · MNIST II](python/deep_learning/11_mnist_part2.ipynb) | Which digits a deeper network confuses and how to test your own handwriting | [Open in Colab](https://colab.research.google.com/github/HenriGab/Python-Kmeans/blob/main/python/deep_learning/11_mnist_part2.ipynb) |
 
-## Quick start
+![Circles lab: training loss and decision boundary, with misclassified points outlined in black](python/assets/circles-test.png)
 
-From the repository root, use Python 3.11 and a virtual environment:
+*Circles lab: the line separates the predicted classes. Black rings mark incorrect predictions.*
 
-```sh
-python -m venv .venv
-source .venv/bin/activate
-python -m pip install numpy matplotlib seaborn scikit-learn
-python -i python/machine_learning/03_kmeans.py
-```
+## More exercises
 
-Close each chart to advance. At the Python prompt, run `plt.show()` to display the final comparison grid. These experiments vary several parameters at once, so do not interpret a change in random seed as a causal effect on accuracy.
+- **Python fundamentals:** [Collections](python/fundamentals/01_collections.py) and [NumPy](python/fundamentals/02_numpy.py)
+- **Machine learning:** [K-means clustering](python/machine_learning/03_kmeans.py) and [support vector machines](python/machine_learning/05_svm.py)
+- **Neural networks:** [Playground notes](python/deep_learning/07_playground.md), [Moons](python/deep_learning/08_moons.py) and [extended Circles exercise](python/deep_learning/09_circles.py)
+- **Computer vision:** [Read text from an image with Tesseract](python/computer_vision/ocr.py)
 
-## Other labs
-
-- For OCR, install the Tesseract executable and `pip install pillow pytesseract`, then run `python python/computer_vision/ocr.py path/to/image.png`. No plate images are included.
-- The SVM wine section needs pandas and [wine_fraud.csv](https://www.kaggle.com/datasets/asmaabdolahpoor/wine-fraud) in the working directory.
-- Deep learning exports are designed for interactive use. Use TensorFlow/Keras, pandas, PrettyTable and Pillow in addition to the plotting packages. MNIST downloads on first use. Custom digit examples need local images and edited Drive paths. Run sections separately; notebook expressions may not display in a terminal.
-- [Starter versions](python/templates/deep_learning) are kept separate for comparison. The Playground exercise is Markdown because it contains notes and screenshots rather than a training script. Course references are retained in the files.
+[Browse all Python files](python/) · [Starter exercises](python/templates/deep_learning/)
